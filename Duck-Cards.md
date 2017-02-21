@@ -1,0 +1,2 @@
+Hey guys lets put all our "duck card" information here.
+I think you just click edit and then create a new paragraph. If ya'll have suggestions on a better way to keep all our info in one convenient place let me know. 
