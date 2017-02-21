@@ -1,1 +1,1 @@
-Put your trivia questions here. 
+Put your trivia questions here:
