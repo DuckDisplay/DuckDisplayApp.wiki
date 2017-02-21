@@ -1,1 +1,0 @@
-Hey guys. Lets try to put all the duck card facts and trivia questions here. 
